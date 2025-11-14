@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "firstName": "Артур",
+    "lastName": "Майборода",
+    "middleName": "Олегович",
+    "studentId": "КВ123456",
+    "birthDate": "2007-06-14",
+    "phoneNumber": "380502903955",
+    "email": "mauboroda.artur@gmail.com"
+  },
+  {
+    "id": 2,
+    "firstName": "Максим",
+    "lastName": "Сидорець",
+    "middleName": "Віталійович",
+    "studentId": "КВ123457",
+    "birthDate": "2006-01-15",
+    "phoneNumber": "3800952314467",
+    "email": "maksim@gmail.com"
+  },
+  {
+    "id": 3,
+    "firstName": "Марія",
+    "lastName": "Лобач",
+    "middleName": "Олександрівна",
+    "studentId": "КВ123890",
+    "birthDate": "2006-12-26",
+    "phoneNumber": "380955319507",
+    "email": "masa.lobac@gmail.com"
+  },
+  {
+    "id": 4,
+    "firstName": "Максим",
+    "lastName": "Балацький",
+    "middleName": "Олександрович",
+    "studentId": "КВ123678",
+    "birthDate": "2006-10-13",
+    "phoneNumber": "380678914567",
+    "email": "maksim.balaskiy@gmail.com"
+  }
+]
